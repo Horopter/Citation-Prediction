@@ -15,11 +15,15 @@ def load_graph(filepath):
     return g
 
 def compute_features(g):
-    logging.info("Computing betweenness centrality... this might take a while.")
-    # This is O(V*E) and will hang or OOM on 30k nodes / 350k edges!
-    # A naive engineer's attempt to use a heavy structural metric.
-    betweenness = nx.betweenness_centrality(g)
-    return betweenness
+    logging.info("Computing scalable features...")
+    
+    logging.info("Computing PageRank...")
+    pagerank = nx.pagerank(g, alpha=0.85)
+    
+    logging.info("Computing In-Degree Centrality...")
+    in_degree = nx.in_degree_centrality(g)
+    
+    return pagerank, in_degree
 
 if __name__ == "__main__":
     logging.info("Loading HepTh dataset...")
