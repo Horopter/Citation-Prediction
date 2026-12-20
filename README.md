@@ -19,9 +19,9 @@ This is the canonical repository. Earlier copies of the same citation work are p
 | Version | Branch | Tag | Source | What it contains |
 |---|---|---|---|---|
 | 0.1 | `version/0.1-citation-impact-networks` | `v0.1` | `citation-impact-networks` | 2018 SNAP citation-graph / PageRank experiment |
-| 1.0 | `version/1.0-kaggle2-codefreeze` | `v1.0` | `Kaggle2` tag `codefreeze-2025-11-18` | November 2025 freeze, including the original pipeline scripts and `archive/f-25-si-670-kaggle-2.zip` |
+| 1.0 | `version/1.0-kaggle2-codefreeze` | `v1.0` | `Kaggle2` tag `codefreeze-2025-11-18` | November 2025 freeze and original pipeline scripts |
 | 1.1 | `version/1.1-kaggle2` | `v1.1` | `Kaggle2` `main` | Refactored notebooks, ensemble scripts, and processed data |
-| 1.2 | `version/1.2-kaggle2-submission` | `v1.2` | `Kaggle2` `submission` | Submission branch with `submission.zip` |
+| 1.2 | `version/1.2-kaggle2-submission` | `v1.2` | `Kaggle2` `submission` | Submission-branch code tree |
 | 2.0 | `main` | `v2.0` | `Citation-Prediction` | Current pipeline, logo, trained models, and competition artifacts |
 
 ```sh

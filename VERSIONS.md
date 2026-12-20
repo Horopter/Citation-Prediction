@@ -24,4 +24,11 @@ This is a separate 2018 project: SNAP `cit-HepTh` / `cit-HepPh` graphs, PageRank
 
 ## Git LFS
 
-Version branches keep the original LFS pointers. Uploading those large objects into this repository is blocked until the GitHub LFS budget is increased. Until then, `git lfs pull` for v1.0–v1.2 can use `Horopter/Kaggle2`, which still holds the objects.
+`Citation-Prediction` exceeded its GitHub LFS budget, so the full `Kaggle2` history could not be pushed: that history references LFS objects this repo does not already store.
+
+v1.0–v1.2 are therefore code snapshots of the `Kaggle2` tips:
+
+- Shared LFS files keep the same pointers already present on `main` (processed parquet files and embedding models).
+- Unique LFS artifacts, including `archive/f-25-si-670-kaggle-2.zip` and `submission.zip`, remain on `Horopter/Kaggle2`. Each missing file has a `.MISSING.txt` recovery note with its original LFS oid.
+
+The original `Kaggle2` repository is unchanged and still holds the full commit history and LFS objects.
