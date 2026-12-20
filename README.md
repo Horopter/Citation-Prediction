@@ -12,6 +12,26 @@ A machine learning pipeline for binary citation prediction (paper impact) using 
 
 **Note**: This repository uses Git LFS (Large File Storage) for large artifacts (data, models, embeddings). After cloning, run `git lfs install` and `git lfs pull` to fetch them. For packaging and large file handling, see `ZIP_INSTRUCTIONS.md` and `file_manager.py`.
 
+## Versions
+
+This is the canonical repository. Earlier copies of the same citation work are preserved as version branches:
+
+| Version | Branch | Tag | Source | What it contains |
+|---|---|---|---|---|
+| 0.1 | `version/0.1-citation-impact-networks` | `v0.1` | `citation-impact-networks` | 2018 SNAP citation-graph / PageRank experiment |
+| 1.0 | `version/1.0-kaggle2-codefreeze` | `v1.0` | `Kaggle2` tag `codefreeze-2025-11-18` | November 2025 freeze, including the original pipeline scripts and `archive/f-25-si-670-kaggle-2.zip` |
+| 1.1 | `version/1.1-kaggle2` | `v1.1` | `Kaggle2` `main` | Refactored notebooks, ensemble scripts, and processed data |
+| 1.2 | `version/1.2-kaggle2-submission` | `v1.2` | `Kaggle2` `submission` | Submission branch with `submission.zip` |
+| 2.0 | `main` | `v2.0` | `Citation-Prediction` | Current pipeline, logo, trained models, and competition artifacts |
+
+```sh
+git checkout v1.1
+# or
+git checkout version/1.1-kaggle2
+```
+
+See `VERSIONS.md` for the code comparison behind this layout.
+
 ## Overview
 
 This project covers end-to-end ETL (JSONL to Parquet), feature extraction, embedding generation, model training, and ensemble inference for a Kaggle-style binary classification task. The ensemble uses saved model checkpoints in `models/saved_models/` and produces a Kaggle submission CSV via `src/scripts/ensemble_predict.py`.
