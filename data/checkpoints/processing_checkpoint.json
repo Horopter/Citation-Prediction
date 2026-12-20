@@ -1,0 +1,80 @@
+{
+  "train": {
+    "feature_extraction": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:15:00.125668"
+    },
+    "embeddings_sent_transformer": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:15:58.388819"
+    },
+    "embeddings_scibert": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:17:27.232169"
+    },
+    "embeddings_specter2": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:19:03.027994"
+    }
+  },
+  "val": {
+    "feature_extraction": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:15:03.806063"
+    },
+    "embeddings_sent_transformer": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:16:04.699943"
+    },
+    "embeddings_scibert": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:17:39.918597"
+    },
+    "embeddings_specter2": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:19:16.003747"
+    }
+  },
+  "test": {
+    "feature_extraction": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:15:07.453316"
+    },
+    "embeddings_sent_transformer": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:16:13.762074"
+    },
+    "embeddings_scibert": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:17:53.300765"
+    },
+    "embeddings_specter2": {
+      "completed_chunks": 1,
+      "total_chunks": 1,
+      "status": "completed",
+      "timestamp": "2025-11-17 03:19:31.601725"
+    }
+  }
+}
