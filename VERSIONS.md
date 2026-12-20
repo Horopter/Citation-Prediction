@@ -21,3 +21,7 @@ This is a separate 2018 project: SNAP `cit-HepTh` / `cit-HepPh` graphs, PageRank
 ## Current main → v2.0
 
 `main` remains the working tree. The 2026-10-18 `archive/local-2026-10-18-1792332834` branch is an empty cleanup snapshot and is left unchanged.
+
+## Git LFS
+
+Version branches keep the original LFS pointers. Uploading those large objects into this repository is blocked until the GitHub LFS budget is increased. Until then, `git lfs pull` for v1.0–v1.2 can use `Horopter/Kaggle2`, which still holds the objects.
