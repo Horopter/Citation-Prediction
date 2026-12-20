@@ -1,0 +1,75 @@
+# Files and directories to exclude when creating zip files
+# This helps avoid "zip bomb" detection" errors
+
+# Virtual environments
+venv/
+*.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large data files
+data/processed/*.parquet
+data/results/*.parquet
+data/results/*.npy
+data/nltk_data/
+
+# Model files (very large)
+models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# Cache directories
+.cache/
+.pip-cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs (can be large)
+logs/*.log
+logs/*.out
+logs/*.err
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Git
+.git/
+
+# SLURM temporary directories
+weights/
+
+# Jupyter
+.jupyter/
+*.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+

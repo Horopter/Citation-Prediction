@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Data files (large)
+*.jsonl
+*.parquet
+*.csv
+*.zip
+
+# Model files (large, download separately)
+models/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+logs/
+*.out
+*.err
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pip-cache/
+
+# Package files
+src.tar.gz
+*.tar.gz
+
+# GreatLakes specific
+work_symlink/
+
+
+# Organized folders
+logs/*.log
+pids/*.pid
+!logs/.gitkeep
+!pids/.gitkeep
+
+# Raw data files (too large for git)
+data/raw/
